@@ -1,0 +1,32 @@
+.headingtitle{
+  font-size: clamp(1.875rem, 1.2rem + 3.4vw, 3.75rem);
+
+  font-family: 'Nyght Serif', serif;
+  font-weight:lighter;
+  font-style: italic;
+  color:#fff;
+}
+.datepara{
+ 
+  font-size: clamp(0.5rem, 0.4rem + 0.59vw, 1.25rem);
+
+  
+  font-weight:lighter;
+  color:#fff;
+  width: 100%;
+  
+  text-align:right;
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+
+}
+.background-card{
+  background-image: url('/public/bgblack.png');
+  background-repeat:no-repeat;
+  background-size: cover;
+  padding: 20px;
+  justify-content: center;
+  position: relative;
+
+}
